@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-11-27T16:05:43.383114",
-    "count": 21
+    "last_updated": "2026-11-28T15:00:42.930846",
+    "count": 20
   },
   "events": [
     {
@@ -575,35 +575,6 @@
       ],
       "tags": [],
       "updated_at": "2026-11-23T17:18:51.803702"
-    },
-    {
-      "title": "Psychoanalysis under Conditions of War - Part 37",
-      "description": null,
-      "start_date": "2026-11-19T19:00:00+01:00",
-      "format": "online",
-      "event_type": "other",
-      "location": {
-        "venue": "via Zoom"
-      },
-      "registration": {
-        "url": "https://www.freud-museum.at/en/en/detail/psychoanalysis-under-conditions-of-war-part-37"
-      },
-      "source": {
-        "type": "website",
-        "url": "https://www.freud-museum.at/en",
-        "name": "Sigmund Freud Museum Vienna",
-        "scraped_at": "2026-11-17T15:29:02.949599"
-      },
-      "id": "66b517302782620c",
-      "completeness_score": 70,
-      "missing_fields": [
-        "event_type",
-        "description",
-        "organizer"
-      ],
-      "organizer": {},
-      "tags": [],
-      "updated_at": "2026-11-18T15:02:59.621716"
     },
     {
       "title": "The Strange Life of Fragments: Enactments, the Uncanny, and the Writing of Psychoanalysis — Carlos Padrón",
