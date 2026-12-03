@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-12-02T01:07:35.902264",
-    "count": 20
+    "last_updated": "2026-12-03T06:10:15.968990",
+    "count": 21
   },
   "events": [
     {
@@ -605,6 +605,31 @@
       ],
       "tags": [],
       "updated_at": "2026-11-23T17:18:51.802919"
+    },
+    {
+      "title": "Compassion in the Face of Human Destructiveness: Erich Fromm and the Holocaust Correspondence",
+      "description": "Mon, 7. December 202617:00–18:30,Sigmund Freud Museum",
+      "start_date": "2026-12-07T17:00:00+01:00",
+      "format": "in-person",
+      "event_type": "other",
+      "location": {
+        "venue": "Sigmund Freud Museum"
+      },
+      "registration": {
+        "url": "https://www.freud-museum.at/en/en/detail/compassion-in-the-face-of-human-destructiveness-erich-fromm-and-the-holocaust-correspondence"
+      },
+      "source": {
+        "type": "website",
+        "url": "https://www.freud-museum.at/en",
+        "name": "Sigmund Freud Museum Vienna",
+        "scraped_at": "2026-12-03T06:10:12.756567"
+      },
+      "id": "7e053dd11a91a641",
+      "completeness_score": 80,
+      "missing_fields": [
+        "event_type",
+        "organizer"
+      ]
     }
   ]
 }
