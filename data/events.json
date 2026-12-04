@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-03T06:10:15.968990",
+    "last_updated": "2026-12-04T14:18:34.890788",
     "count": 21
   },
   "events": [
@@ -629,7 +629,10 @@
       "missing_fields": [
         "event_type",
         "organizer"
-      ]
+      ],
+      "organizer": {},
+      "tags": [],
+      "updated_at": "2026-12-04T14:18:34.890695"
     }
   ]
 }
