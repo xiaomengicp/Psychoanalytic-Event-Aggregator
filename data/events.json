@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-10T21:57:05.136187",
+    "last_updated": "2026-12-11T22:51:54.750382",
     "count": 23
   },
   "events": [
@@ -33,7 +33,7 @@
         "location"
       ],
       "tags": [],
-      "updated_at": "2026-12-10T21:57:05.134201"
+      "updated_at": "2026-12-11T22:51:54.747897"
     },
     {
       "title": "Narcissistic leaders: Bunkers and Monuments – Kevin Volkan, EdD, PhD, MPH",
@@ -64,7 +64,7 @@
         "location"
       ],
       "tags": [],
-      "updated_at": "2026-12-10T21:57:05.134855"
+      "updated_at": "2026-12-11T22:51:54.748685"
     },
     {
       "title": "The Realm Between – Sara Ekenstierna, PhD, LPsy",
@@ -184,7 +184,7 @@
         "location"
       ],
       "tags": [],
-      "updated_at": "2026-12-10T21:57:05.134423"
+      "updated_at": "2026-12-11T22:51:54.748187"
     },
     {
       "title": "The Kids Are Alright: Surveillance, Privacy, and Adolescent Development — A Winnicottian Perspective – Mike Langlois, LICSW",
@@ -214,7 +214,7 @@
         "location"
       ],
       "tags": [],
-      "updated_at": "2026-12-10T21:57:05.134945"
+      "updated_at": "2026-12-11T22:51:54.748802"
     },
     {
       "title": "From synapse to sentience – Karl J. Friston, MBBS, MA, MRCPsych, MAE, FMedSci, FRBS, FRS",
@@ -274,7 +274,7 @@
         "location"
       ],
       "tags": [],
-      "updated_at": "2026-12-10T21:57:05.134181"
+      "updated_at": "2026-12-11T22:51:54.747872"
     },
     {
       "title": "Towards a psychoanalysis that loves us back – Dr. Avgi Saketopoulou",
@@ -304,7 +304,7 @@
         "location"
       ],
       "tags": [],
-      "updated_at": "2026-12-10T21:57:05.135239"
+      "updated_at": "2026-12-11T22:51:54.749193"
     },
     {
       "title": "From Crisis to Model: Holding Context and Restoring Meaning — The Maana Journey – Najla Asmar",
@@ -334,7 +334,7 @@
         "location"
       ],
       "tags": [],
-      "updated_at": "2026-12-10T21:57:05.135364"
+      "updated_at": "2026-12-11T22:51:54.749354"
     },
     {
       "title": "Who Owns the Story? Ethical Reflections on Writing the Psychodynamic Case Study — Aner Govrin",
@@ -364,7 +364,7 @@
         "location"
       ],
       "tags": [],
-      "updated_at": "2026-12-10T21:57:05.135495"
+      "updated_at": "2026-12-11T22:51:54.749523"
     },
     {
       "title": "From synapse to sentience – Karl J. Friston, MBBS, MA, MRCPsych, MAE, FMedSci, FRBS, FRS",
@@ -394,7 +394,7 @@
         "location"
       ],
       "tags": [],
-      "updated_at": "2026-12-10T21:57:05.134361"
+      "updated_at": "2026-12-11T22:51:54.748105"
     },
     {
       "title": "Holding and Containing: “The Metaphor of the Baby” In Winnicott, Bion and Klein — Stephen Seligman",
@@ -424,7 +424,7 @@
         "location"
       ],
       "tags": [],
-      "updated_at": "2026-12-10T21:57:05.135654"
+      "updated_at": "2026-12-11T22:51:54.749727"
     },
     {
       "title": "The Many Selves of Odysseus: Looking at the Odyssey Through a Contemporary Psychoanalytic Lens — David Shaddock PHD, MFT",
@@ -454,7 +454,7 @@
         "location"
       ],
       "tags": [],
-      "updated_at": "2026-12-10T21:57:05.134829"
+      "updated_at": "2026-12-11T22:51:54.748648"
     },
     {
       "title": "The Other Kind of Othering: A Response to Helplessness During Troubled Times — Michael Korson, LMFT, CGP",
@@ -514,7 +514,7 @@
         "location"
       ],
       "tags": [],
-      "updated_at": "2026-12-10T21:57:05.135138"
+      "updated_at": "2026-12-11T22:51:54.749062"
     },
     {
       "title": "From Oedipus to Odysseus: Narrative, Psychic Structure, and the Nature of the Self — Michael J. Thompson",
@@ -544,7 +544,7 @@
         "location"
       ],
       "tags": [],
-      "updated_at": "2026-12-10T21:57:05.135890"
+      "updated_at": "2026-12-11T22:51:54.750007"
     },
     {
       "title": "Pragmatic Psychoanalysis  – Daniel Goldin, Psy.D.",
@@ -574,7 +574,7 @@
         "location"
       ],
       "tags": [],
-      "updated_at": "2026-12-10T21:57:05.134599"
+      "updated_at": "2026-12-11T22:51:54.748413"
     },
     {
       "title": "The Strange Life of Fragments: Enactments, the Uncanny, and the Writing of Psychoanalysis — Carlos Padrón",
@@ -604,7 +604,7 @@
         "location"
       ],
       "tags": [],
-      "updated_at": "2026-12-10T21:57:05.134061"
+      "updated_at": "2026-12-11T22:51:54.747724"
     },
     {
       "title": "Compassion in the Face of Human Destructiveness: Erich Fromm and the Holocaust Correspondence",
@@ -686,7 +686,10 @@
       "missing_fields": [
         "event_type",
         "organizer"
-      ]
+      ],
+      "organizer": {},
+      "tags": [],
+      "updated_at": "2026-12-11T22:51:54.750310"
     }
   ]
 }
